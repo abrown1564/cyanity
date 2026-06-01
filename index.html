@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cyanity - DJ available for bookings. Deep House, Tech House, Techno, UK Garage, D&B, Afrobeats and more. Bristol / London.">
+  <title>Cyanity | DJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Comfortaa:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAV
+  ═══════════════════════════════════════════ -->
+  <header id="site-header">
+    <nav class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="cyanitylogo2.png" alt="Cyanity" class="logo-img">
+        <span class="logo-text">cyanity</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#mixes">Mixes</a></li>
+        <li><a href="#gigs">Gigs</a></li>
+        <li><a href="#book">Book</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+
+      <!-- theme toggle hidden for now -->
+
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section id="hero">
+      <video class="hero-video" autoplay loop muted playsinline preload="auto">
+        <source src="cyanitybluevideo1.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         VIBE SELECTOR
+    ═══════════════════════════════════════════ -->
+    <section id="vibe" class="vibe-section">
+      <div class="container">
+        <h2 class="vibe-heading">choose your vibe</h2>
+        <div class="vibe-icons">
+
+          <button class="vibe-btn" aria-label="Deep and trippy"
+            data-feed="%2FCyanity%2Fluminal-vectors-of-the-mind-chill-introspective-hypnotic-philosophical-deep-house-mix%2F"
+            data-title="Vectors of the Mind">
+            <div class="vibe-icon-wrap">
+              <img src="trippy-house-face.png" alt="">
+            </div>
+            <span class="vibe-label">deep &amp; trippy</span>
+          </button>
+
+          <button class="vibe-btn" aria-label="Explicit house - 18 plus"
+            data-feed="%2FCyanity%2Fhousehead%2F"
+            data-title="househead">
+            <div class="vibe-icon-wrap">
+              <img src="blue-face.png" alt="">
+            </div>
+            <span class="vibe-label">explicit <span class="vibe-age">18+</span></span>
+          </button>
+
+          <button class="vibe-btn" aria-label="Techy"
+            data-feed="%2FCyanity%2Ftechy-techy-tech-house%2F"
+            data-title="Techy Techy Tech House">
+            <div class="vibe-icon-wrap">
+              <img src="robot.png" alt="">
+            </div>
+            <span class="vibe-label">techy</span>
+          </button>
+
+          <button class="vibe-btn" aria-label="Bass down"
+            data-feed="%2FCyanity%2Fi-like-my-beats-fast-and-my-bass-down-___%2F"
+            data-title="I Like My Beats Fast And My Bass Down">
+            <div class="vibe-icon-wrap">
+              <img src="droopy-green-guy.png" alt="">
+            </div>
+            <span class="vibe-label">bass down</span>
+          </button>
+
+          <button class="vibe-btn" aria-label="In Wonderland"
+            data-feed="%2FCyanity%2Fin-wonderland%2F"
+            data-title="in Wonderland">
+            <div class="vibe-icon-wrap">
+              <img src="cheshire cat.png" alt="">
+            </div>
+            <span class="vibe-label">in wonderland</span>
+          </button>
+
+          <button class="vibe-btn" aria-label="Into the Blue"
+            data-feed="%2FCyanity%2Finto-the-blue%2F"
+            data-title="Into the Blue">
+            <div class="vibe-icon-wrap">
+              <img src="drinkme.png" alt="">
+            </div>
+            <span class="vibe-label">into the blue</span>
+          </button>
+
+        </div>
+
+        <div class="vibe-player-wrap" id="vibePlayerWrap">
+          <p class="vibe-now-playing" id="vibeNowPlaying"></p>
+          <div id="vibePlayerContainer"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+
+          <div class="about-visual">
+            <div class="about-img-wrap dark-only">
+              <img src="A Rabbit (1).png" alt="Alice">
+            </div>
+            <div class="about-img-wrap party-only">
+              <img src="freshbeats.jpg" alt="Fresh Beats @ Club Makossa">
+            </div>
+          </div>
+
+          <div class="about-text">
+            <h2 class="section-heading">About</h2>
+            <p>Hi, I'm Alice - performing as <strong>Cyanity</strong>. Based between Bristol and London, I play everything from deep, hypnotic house to full-throttle club sets depending on what the night needs.</p>
+            <p>Trained at the <a href="https://www.l-sem.com/beginner-dj-course-london" target="_blank" rel="noopener">London School of Electronic Music</a> on industry-standard Pioneer gear, I've been playing out since September 2024 - first set at Fresh Beats @ Club Makossa in Dalston, followed by a six-month residency at Blame Gloria in Bristol throughout 2025. Club nights, garden parties, hen dos, private events - loving every bit of it.</p>
+            <p>My first love is deep electronic music: Deep House, Tech House, minimal techno, anything that builds a mood. But I'm equally comfortable getting a crowd jumping with UK Garage, D&amp;B, Afrobeats, or a nostalgic 80s/90s set - or a bit of everything! just tell me what you need :&#41;.</p>
+            <p>It's been a busy year so I haven't been recording much recently... but new mixes coming soon!</p>
+
+            <div class="genre-tags">
+              <span class="tag">Deep House</span>
+              <span class="tag">Tech House</span>
+              <span class="tag">Techno</span>
+              <span class="tag">Minimal</span>
+              <span class="tag">Trip Hop</span>
+              <span class="tag">UK Garage</span>
+              <span class="tag">Drum &amp; Bass</span>
+              <span class="tag">Afrobeats</span>
+              <span class="tag">80s / 90s</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         BANNER STRIP
+    ═══════════════════════════════════════════ -->
+    <div class="banner-strip">
+      <img src="banner awesome take 2.png" alt="">
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         MIXES
+    ═══════════════════════════════════════════ -->
+    <section id="mixes" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-heading">Mixes</h2>
+          <a href="https://www.mixcloud.com/Cyanity/" target="_blank" rel="noopener" class="section-link">All on Mixcloud ↗</a>
+        </div>
+
+        <!-- Featured mixes (have artwork) -->
+        <div class="mixes-featured">
+          <div class="mix-card mix-featured">
+            <div class="mix-cover">
+              <img src="Origins cover.png" alt="Origins">
+            </div>
+            <div class="mix-info">
+              <h3>Origins</h3>
+              <p class="mix-meta">Debut mix &nbsp;·&nbsp; Vocal House &nbsp;·&nbsp; July 2024 &nbsp;·&nbsp; 58 min</p>
+              <iframe title="Origins by Cyanity" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Fcyanity-debut-mix-july-2024-vocal-house-mix%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card mix-featured">
+            <div class="mix-cover">
+              <img src="freshbeats.jpg" alt="Fresh Beats">
+            </div>
+            <div class="mix-info">
+              <h3>Fresh Beats @ Club Makossa</h3>
+              <p class="mix-meta">Live set &nbsp;·&nbsp; Dalston &nbsp;·&nbsp; 14 Sept 2024 &nbsp;·&nbsp; 1hr 1min</p>
+              <iframe title="Fresh Beats by Cyanity" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Ffresh-beats-club-makossa-14-september%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mix grid -->
+        <div class="mixes-grid">
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <video autoplay loop muted playsinline preload="none" class="cover-video">
+                <source src="trippy2.mp4" type="video/mp4">
+                <img src="god in the stars.png" alt="Vectors of the Mind">
+              </video>
+              <button class="video-toggle" aria-label="Pause video">⏸</button>
+            </div>
+            <div class="mix-grid-body">
+              <h3>Vectors of the Mind</h3>
+              <p class="mix-meta">Deep House &nbsp;·&nbsp; 1hr 45min</p>
+              <iframe title="Vectors of the Mind" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Fluminal-vectors-of-the-mind-chill-introspective-hypnotic-philosophical-deep-house-mix%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="aliceinwonderlandsmileymoon.png" alt="in Wonderland">
+            </div>
+            <div class="mix-grid-body">
+              <h3>in Wonderland</h3>
+              <p class="mix-meta">47 min</p>
+              <iframe title="in Wonderland" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Fin-wonderland%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="hooch.jpeg" alt="I Like My Beats Fast">
+            </div>
+            <div class="mix-grid-body">
+              <h3>I Like My Beats Fast And My Bass Down</h3>
+              <p class="mix-meta">51 min</p>
+              <iframe title="I Like My Beats Fast" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Fi-like-my-beats-fast-and-my-bass-down-___%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="tech house.jpg" alt="Techy Techy Tech House">
+            </div>
+            <div class="mix-grid-body">
+              <h3>Techy Techy Tech House</h3>
+              <p class="mix-meta">Tech House &nbsp;·&nbsp; 1hr 1min</p>
+              <iframe title="Techy Techy Tech House" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Ftechy-techy-tech-house%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="cyanity lis.jpeg" alt="Into the Blue">
+            </div>
+            <div class="mix-grid-body">
+              <h3>Into the Blue</h3>
+              <p class="mix-meta">34 min</p>
+              <iframe title="Into the Blue" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Finto-the-blue%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="robot guyyyy.webp" alt="Tech House Warm Up">
+            </div>
+            <div class="mix-grid-body">
+              <h3>Tech House - Short Warm Up</h3>
+              <p class="mix-meta">Tech House &nbsp;·&nbsp; 24 min</p>
+              <iframe title="Tech House Warm Up" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Ftech-house-short-warm-up-set%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="cyanitylogo2.png" alt="Cyanity Intro Mix">
+            </div>
+            <div class="mix-grid-body">
+              <h3>Cyanity Intro Mix</h3>
+              <p class="mix-meta">21 min</p>
+              <iframe title="Intro Mix" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Fbooty-bass-comp-cyanity%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+
+          <div class="mix-card">
+            <div class="mix-grid-cover">
+              <img src="hooch.jpeg" alt="househead">
+            </div>
+            <div class="mix-grid-body">
+              <h3>househead</h3>
+              <p class="mix-meta">Explicit &nbsp;·&nbsp; Oct 2024 &nbsp;·&nbsp; 1hr 34min</p>
+              <iframe title="househead" width="100%" height="60"
+                src="https://www.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&feed=%2FCyanity%2Fhousehead%2F"
+                frameborder="0" allow="autoplay"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         LISTENING (SPOTIFY)
+    ═══════════════════════════════════════════ -->
+    <section id="listening" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-heading">Currently Listening</h2>
+          <p class="section-sub-text">What's on rotation right now</p>
+        </div>
+
+        <div class="spotify-grid" id="spotifyGrid">
+
+          <div class="spotify-card">
+            <p class="spotify-label">i'm liking</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0RJRF55W5lt?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">my playlist</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/1lKEpprWOLJ9qUGImuP2bQ?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">really enjoying</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/4VpuRjqBMYiKp7yGz9pfI1?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">my playlist - philosophical / trippy deep house vocal stuff</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/7rzH1gKXtpxaKeZW7pyfeq?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">very long</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/42A6Gwh4CBIGPlfg6x9onY?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">uplifting house</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/75LQR2gOM1MRRYWJl1IN6Z?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">songs to make you feel kinda fierce</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/5pVp58CyGyTKgJ2qRTz2iQ?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">chill, slow, drip bass - don't know how else to describe</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/1mqNB6lwjIcff8mP5vlQYj?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">i also like normal music xD</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/4c1HuAeYQneTnAWm39hLj9?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">stuff i had on repeat in the 2010s</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/1FrYcokgAgekoBfOIaXspT?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+          <div class="spotify-card">
+            <p class="spotify-label">i am a little obsessed with collecting music that has matrix references</p>
+            <iframe title="Spotify playlist" loading="lazy" frameborder="0"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              src="https://open.spotify.com/embed/playlist/7zLX3BgSJ0E21UATQV4pZ9?utm_source=generator&theme=0"
+              width="100%" height="152"></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         GIGS
+    ═══════════════════════════════════════════ -->
+    <section id="gigs" class="section section-alt">
+      <div class="container">
+        <h2 class="section-heading">Gigs</h2>
+        <div class="gigs-list">
+
+          <div class="gig-item">
+            <div class="gig-date">
+              <span class="gig-month">Sept</span>
+              <span class="gig-year">2024</span>
+            </div>
+            <div class="gig-detail">
+              <h3>Fresh Beats @ Club Makossa</h3>
+              <p>115 Kingsland High St, Dalston, London &nbsp;·&nbsp; LSEM DJ night &nbsp;·&nbsp; 9pm–Late</p>
+              <a href="https://www.mixcloud.com/Cyanity/fresh-beats-club-makossa-14-september/"
+                 target="_blank" rel="noopener" class="gig-link">Listen to recording ↗</a>
+            </div>
+          </div>
+
+          <div class="gig-item">
+            <div class="gig-date">
+              <span class="gig-month">2025</span>
+              <span class="gig-year">Residency</span>
+            </div>
+            <div class="gig-detail">
+              <h3>Blame Gloria - Bristol</h3>
+              <p>Six-month residency at one of Bristol's best-loved venues</p>
+            </div>
+          </div>
+
+          <div class="gig-item">
+            <div class="gig-date">
+              <span class="gig-month">Ongoing</span>
+            </div>
+            <div class="gig-detail">
+              <h3>Private Events &amp; Garden Parties</h3>
+              <p>Available for private bookings - birthdays, garden parties, hen/stag dos, clubs and more</p>
+              <a href="#book" class="gig-link">Enquire ↓</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         BOOK
+    ═══════════════════════════════════════════ -->
+    <section id="book" class="section">
+      <div class="container">
+        <div class="book-grid">
+
+          <div class="book-intro">
+            <h2 class="section-heading">Book</h2>
+            <p>Fill in the form and I'll get back to you within 48 hours.</p>
+            <div class="book-art">
+              <img src="bookings.png" alt="Cyanity Bookings">
+            </div>
+          </div>
+
+          <!-- NOTE FOR SETUP:
+               Go to formspree.io, sign up free with cyanitydj@outlook.com,
+               create a form, and replace xdajravj below with your form's ID.
+               First submission will trigger a verification email.
+          -->
+          <form class="booking-form" action="https://formspree.io/f/xdajravj" method="POST">
+            <input type="hidden" name="_cc" value="apatemanbrown@outlook.com">
+            <input type="hidden" name="_subject" value="New booking enquiry - Cyanity">
+            <input type="hidden" name="_replyto" value="">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required placeholder="Your name">
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required placeholder="you@example.com">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" placeholder="Optional">
+              </div>
+              <div class="form-group">
+                <label for="event-type">Event type *</label>
+                <select id="event-type" name="event_type" required>
+                  <option value="" disabled selected>Select…</option>
+                  <option>Club night</option>
+                  <option>Garden party</option>
+                  <option>Hen / Stag do</option>
+                  <option>Private party</option>
+                  <option>Corporate event</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="event-date">Proposed date *</label>
+                <input type="date" id="event-date" name="event_date" required>
+              </div>
+              <div class="form-group">
+                <label for="event-time">Proposed time</label>
+                <input type="time" id="event-time" name="event_time">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="venue">Venue / location</label>
+              <input type="text" id="venue" name="venue" placeholder="Club name or address">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Anything else?</label>
+              <textarea id="message" name="message" rows="4"
+                placeholder="Genre preferences, set length, equipment, etc."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-submit">Send enquiry</button>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         REVIEWS
+    ═══════════════════════════════════════════ -->
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <div class="reviews-header">
+          <h2 class="section-heading">Reviews</h2>
+          <div class="reviews-art">
+            <img src="curtain.png" alt="" class="curtain-blend">
+          </div>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+          <div class="reviews-empty">
+            <p>Reviews coming soon.</p>
+          </div>
+        </div>
+
+        <div class="review-cta">
+          <h3>Worked with Cyanity?</h3>
+          <button class="btn-ghost" id="toggleReviewForm">Leave a review</button>
+        </div>
+
+        <form class="review-form" id="reviewForm" action="https://formspree.io/f/xdajravj" method="POST"
+              aria-hidden="true">
+          <input type="hidden" name="_cc" value="apatemanbrown@outlook.com">
+          <input type="hidden" name="_subject" value="New review - Cyanity">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="review-name">Name *</label>
+              <input type="text" id="review-name" name="reviewer_name" required placeholder="Your name">
+            </div>
+            <div class="form-group">
+              <label for="review-event">Event / occasion</label>
+              <input type="text" id="review-event" name="event"
+                placeholder="e.g. Garden party, June 2025">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="review-rating">Rating *</label>
+            <select id="review-rating" name="rating" required>
+              <option value="" disabled selected>Select…</option>
+              <option value="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733; - Excellent</option>
+              <option value="4 stars">&#9733;&#9733;&#9733;&#9733;&#9734; - Great</option>
+              <option value="3 stars">&#9733;&#9733;&#9733;&#9734;&#9734; - Good</option>
+              <option value="2 stars">&#9733;&#9733;&#9734;&#9734;&#9734; - OK</option>
+              <option value="1 star">&#9733;&#9734;&#9734;&#9734;&#9734; - Poor</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="review-text">Review *</label>
+            <textarea id="review-text" name="review" rows="4" required
+              placeholder="Tell us about your experience…"></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-submit">Submit review</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       PORTAL
+  ═══════════════════════════════════════════ -->
+  <section id="portal" class="portal-section">
+    <video id="portalVideo" autoplay loop muted playsinline preload="none">
+      <source src="spinning phoenix rising.mp4" type="video/mp4">
+    </video>
+    <button class="portal-arrow portal-prev" id="portalPrev" aria-label="Previous">&#8592;</button>
+    <button class="portal-arrow portal-next" id="portalNext" aria-label="Next">&#8594;</button>
+    <div class="portal-dots" id="portalDots">
+      <span class="portal-dot active"></span>
+      <span class="portal-dot"></span>
+      <span class="portal-dot"></span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="cyanitylogo2.png" alt="Cyanity" class="footer-logo">
+          <div>
+            <p class="footer-name">Cyanity</p>
+            <p class="footer-location">DJ &nbsp;·&nbsp; Bristol / London</p>
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="https://www.mixcloud.com/Cyanity/" target="_blank" rel="noopener">Mixcloud</a>
+          <a href="#book">Book</a>
+          <a href="mailto:cyanitydj@outlook.com" target="_blank" rel="noopener">Contact</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2025 Cyanity. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://widget.mixcloud.com/media/js/widgetApi.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

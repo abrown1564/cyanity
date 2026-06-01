@@ -1,0 +1,18 @@
+.DS_Store
+Thumbs.db
+
+# Claude local settings
+.claude/
+
+# Preview/experiment file
+preview.html
+
+# Unused assets (kept locally, not needed on site)
+A Rabbit.png
+FreshBeatsPoster.jpg
+alice.webp
+blackhole.mp4
+chechirecat.png
+phoenix2forblackhole.png
+raining cards.png
+trippy.mp4
